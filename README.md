@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Angel Albornoz! 👋
 
-<!--
-**aalbornozl04/aalbornozl04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Software Engineering and Mathematics student dedicated to building efficient, robust, and scalable software solutions. I specialize in data engineering, automation, and quantitative analysis.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Skills
+* **Languages:** Python, Java, C++, SQL, JavaScript
+* **Data & Automation:** BeautifulSoup4, Requests, Pandas, Git
+* **Core Disciplines:** Software Architecture, Quantitative Finance, Data Cleaning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Featured Projects
+* 🚀 **[Automated Web Scraper](https://github.com/aalbornozl04/python-lead-scraper):** Production-ready script with advanced encoding fixes and automated CSV generation.
+
+## 📬 Connect with Me
+* 💼 [LinkedIn](www.linkedin.com/in/angel-albornoz)
+* 📧 Email: aalbornozl2004@gmail.com
